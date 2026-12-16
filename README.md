@@ -25,7 +25,7 @@ I'm a final-year Computer Engineering student at COMSATS University Islamabad, L
 <tr><td width="50%" valign="top"><img src="assets/sw-clipper.jpg" alt="Live Stream Clipper"><br><b>Live Stream Clipper</b><br>Cloud pipeline that records live streams and cuts them into short vertical reels, run from a web dashboard.<br><sub>Python · AWS EC2</sub></td><td width="50%" valign="top"><img src="assets/sw-wardrobe.jpg" alt="AI Wardrobe Try-On App"><br><b>AI Wardrobe Try-On App</b><br>Users add their own clothes and see AI-rendered outfits on their own photo.<br><sub>Node.js · React · Android</sub></td></tr>
 </table>
 
-CalUp and the 3D menu show the real screens. The other four images are concept illustrations; the source for these projects is private or belongs to clients, and I'm happy to walk through any of them.
+CalUp shows the real app screens. The other five images are concept illustrations; the source for these projects is private or belongs to clients, and I'm happy to walk through any of them.
 
 ## Skills
 
