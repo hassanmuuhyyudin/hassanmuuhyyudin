@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Hassan Muhyyudin, Embedded and Software Engineer" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Hassan Muhyyudin, Embedded and Software Engineer" width="100%"></p>
 
 I'm a final-year Computer Engineering student at COMSATS University Islamabad, Lahore Campus. I build embedded and IoT devices end to end (sensing hardware, firmware, the data link to the user) and the software around them.
 
@@ -19,16 +19,13 @@ I'm a final-year Computer Engineering student at COMSATS University Islamabad, L
 
 ## Software and products
 
-| Project | What it is | Stack |
-|---|---|---|
-| **Legacy Land Management App** | Business app for a construction and real-estate company: tracks project expenses and client payments | Full-stack, Supabase |
-| **Voxley** | WhatsApp food-ordering service for restaurants in Pakistan and the UK, with owner dashboard, kitchen screen and rider app | Python, Docker, AWS |
-| **CalUp** | Weight-gain and life-tracking mobile app; an AI backend logs meals from a photo, text or voice | React Native (Expo), Firebase, AWS Lambda |
-| **3D / AR Restaurant Menu** | QR-code web menu where guests place a 3D scan of a dish on their table in AR at real size | Node.js, Express, WebAR |
-| **Live Stream Clipper** | Cloud pipeline that records live streams and cuts them into short reels | Python, AWS EC2 |
-| **AI Wardrobe Try-On App** | Users add their own clothes and see AI-rendered outfits on their own photo | Node.js, React, Android |
+<table>
+<tr><td width="50%" valign="top"><img src="assets/sw-calup.jpg" alt="CalUp"><br><b>CalUp</b><br>Weight-gain and life-tracking mobile app: calories, macros, gym plan and weekly reports; an AI backend logs meals from a photo, text or voice.<br><sub>React Native (Expo) · Firebase · AWS Lambda</sub></td><td width="50%" valign="top"><img src="assets/sw-menu.jpg" alt="3D / AR Restaurant Menu"><br><b>3D / AR Restaurant Menu</b><br>QR-code web menu where guests see each dish in 3D and place it on their own table in AR at real size.<br><sub>Node.js · Express · WebAR</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/sw-voxley.jpg" alt="Voxley"><br><b>Voxley</b><br>WhatsApp food-ordering service for restaurants in Pakistan and the UK, with an owner dashboard, a live kitchen screen and a rider app.<br><sub>Python · Docker · AWS</sub></td><td width="50%" valign="top"><img src="assets/sw-legacy.jpg" alt="Legacy Land Management App"><br><b>Legacy Land Management App</b><br>Business app for a construction and real-estate company: tracks project expenses and client payments.<br><sub>Full-stack · Supabase</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/sw-clipper.jpg" alt="Live Stream Clipper"><br><b>Live Stream Clipper</b><br>Cloud pipeline that records live streams and cuts them into short vertical reels, run from a web dashboard.<br><sub>Python · AWS EC2</sub></td><td width="50%" valign="top"><img src="assets/sw-wardrobe.jpg" alt="AI Wardrobe Try-On App"><br><b>AI Wardrobe Try-On App</b><br>Users add their own clothes and see AI-rendered outfits on their own photo.<br><sub>Node.js · React · Android</sub></td></tr>
+</table>
 
-The source for these is private or belongs to clients. I'm happy to walk through any of them.
+CalUp and the 3D menu show the real screens. The other four images are concept illustrations; the source for these projects is private or belongs to clients, and I'm happy to walk through any of them.
 
 ## Skills
 
